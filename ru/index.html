@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Отсвет — звонки телефона на рабочем столе Linux</title>
+<meta name="description" content="Отсвет переносит Android-телефон на компьютер с Linux: сначала звонки — входящие, ответ, набор, контакты, голос по Bluetooth.">
+<meta property="og:title" content="Отсвет — звонки телефона на рабочем столе Linux">
+<meta property="og:description" content="Отсвет переносит Android-телефон на компьютер с Linux: сначала звонки — входящие, ответ, набор, контакты, голос по Bluetooth.">
+<meta property="og:image" content="https://toxblh.github.io/otsvet/img/ru-call-dark.png">
+<link rel="alternate" hreflang="en" href="https://toxblh.github.io/otsvet/">
+<link rel="alternate" hreflang="ru" href="https://toxblh.github.io/otsvet/ru/">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../ru/"><span class="logo"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M3.6 1.2c.4-.3 1-.3 1.3.1l1.8 2.3c.3.4.3.9 0 1.3l-.9 1.1a9.6 9.6 0 0 0 4.2 4.2l1.1-.9c.4-.3.9-.3 1.3 0l2.3 1.8c.4.3.4.9.1 1.3l-1 1.2c-.6.7-1.6 1-2.5.7A13.4 13.4 0 0 1 2 5.1c-.3-.9 0-1.9.7-2.5z"/></svg></span>Отсвет</a>
+  <nav class="links"><a href="#features">Возможности</a><a href="#screenshots">Скриншоты</a><a href="#how">Как устроено</a><a href="#install">Установка</a><a class="lang" href="../">English</a></nav>
+</div></header>
+
+<main class="wrap">
+<section class="hero">
+  <div>
+    <span class="pill-badge"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M3.6 1.2c.4-.3 1-.3 1.3.1l1.8 2.3c.3.4.3.9 0 1.3l-.9 1.1a9.6 9.6 0 0 0 4.2 4.2l1.1-.9c.4-.3.9-.3 1.3 0l2.3 1.8c.4.3.4.9.1 1.3l-1 1.2c-.6.7-1.6 1-2.5.7A13.4 13.4 0 0 1 2 5.1c-.3-.9 0-1.9.7-2.5z"/></svg>Разговор · 0:42</span>
+    <h1>Звонки телефона <em>прямо на рабочем столе Linux</em></h1>
+    <p class="lead">Отсвет — компаньон для Android-телефона в духе KDE Connect. Первое, что он умеет, — звонки: видно, кто звонит, можно ответить, набрать номер из контактов и говорить через динамики и микрофон компьютера.</p>
+    <div class="buttons">
+      <a class="btn primary" href="https://github.com/Toxblh/otsvet-linux">Для Linux</a>
+      <a class="btn" href="https://github.com/Toxblh/otsvet-android">Для Android</a>
+      <a class="btn" href="#how">Как устроено</a>
+    </div>
+  </div>
+  <div class="stack">
+    <picture><source srcset="../img/ru-dialer-dark.png" media="(prefers-color-scheme: dark)"><img class="shot back" src="../img/ru-dialer-light.png" alt="Контакты и недавние вызовы." loading="lazy"></picture>
+    <picture><source srcset="../img/ru-call-dark.png" media="(prefers-color-scheme: dark)"><img class="shot front" src="../img/ru-call-light.png" alt="Разговор: кто, сколько, оба голоса, микрофон, клавиатура, завершить." loading="lazy"></picture>
+  </div>
+</section>
+
+<section id="features">
+  <h2>Что умеет</h2>
+  <p class="sub">Всё ниже уже есть и работает. Отсвет молодой (0.1): он делается открыто и проверяется на настоящих телефонах.</p>
+  <div class="grid"><div class="card"><div class="ic">📞</div><h3>Своё окно звонка</h3><p>GTK 4 и libadwaita: кто (аватар и имя), сколько идёт разговор, микрофон, клавиатура для тонов, завершить. Ответить или отклонить входящий.</p></div><div class="card"><div class="ic">🔢</div><h3>Набор, контакты, недавние</h3><p>Номер набирается на клавиатуре или находится поиском по контактам; недавние вызовы в один клик. Имя набранного номера видно сразу.</p></div><div class="card"><div class="ic">🎧</div><h3>Голос по Bluetooth</h3><p>Компьютер становится гарнитурой телефона (HFP) через телефонию PipeWire или oFono, как в машине. Отсвет сам сопрягает Bluetooth.</p></div><div class="card"><div class="ic">🌊</div><h3>Оба голоса вживую</h3><p>Волна в окне: собеседник слева, вы справа; серая, когда микрофон выключен.</p></div><div class="card"><div class="ic">🟢</div><h3>Пилюля звонка в панели</h3><p>GNOME: зелёная пилюля с трубкой и временем, как в Android; звонок закреплён первым в списке уведомлений, с микрофоном и завершением.</p></div><div class="card"><div class="ic">📌</div><h3>Всегда поверх</h3><p>GNOME: окно звонка над всеми окнами и на всех рабочих столах.</p></div><div class="card"><div class="ic">🔗</div><h3>Ссылки tel:</h3><p>Нажмите номер на сайте — Отсвет откроется с ним, в том числе из браузеров Flatpak.</p></div><div class="card"><div class="ic">⌨️</div><h3>otsvetctl</h3><p>Всё из терминала: телефоны, сопряжение, звонки, набор, тоны, микрофон, контакты, проверка голоса.</p></div></div>
+</section>
+
+<section id="screenshots">
+  <h2>Скриншоты</h2>
+  <p class="sub">Окно звонка следует за системой: светлая или тёмная тема, русский, английский или украинский.</p>
+  <div class="gallery"><figure><picture><source srcset="../img/ru-call-dark.png" media="(prefers-color-scheme: dark)"><img src="../img/ru-call-light.png" alt="Разговор: кто, сколько, оба голоса, микрофон, клавиатура, завершить." loading="lazy"></picture><figcaption>Разговор: кто, сколько, оба голоса, микрофон, клавиатура, завершить.</figcaption></figure><figure><picture><source srcset="../img/ru-ringing-dark.png" media="(prefers-color-scheme: dark)"><img src="../img/ru-ringing-light.png" alt="Входящий: ответить или отклонить." loading="lazy"></picture><figcaption>Входящий: ответить или отклонить.</figcaption></figure><figure><picture><source srcset="../img/ru-keypad-dark.png" media="(prefers-color-scheme: dark)"><img src="../img/ru-keypad-light.png" alt="Набор: номер введён, контакт найден." loading="lazy"></picture><figcaption>Набор: номер введён, контакт найден.</figcaption></figure><figure><picture><source srcset="../img/ru-dialer-dark.png" media="(prefers-color-scheme: dark)"><img src="../img/ru-dialer-light.png" alt="Контакты и недавние вызовы." loading="lazy"></picture><figcaption>Контакты и недавние вызовы.</figcaption></figure><figure><picture><source srcset="../img/ru-dialing-dark.png" media="(prefers-color-scheme: dark)"><img src="../img/ru-dialing-light.png" alt="Вызов, клавиатура открыта для голосового меню." loading="lazy"></picture><figcaption>Вызов, клавиатура открыта для голосового меню.</figcaption></figure><figure><picture><source srcset="../img/ru-muted-dark.png" media="(prefers-color-scheme: dark)"><img src="../img/ru-muted-light.png" alt="Микрофон выключен: ничего не уходит, и волна это показывает." loading="lazy"></picture><figcaption>Микрофон выключен: ничего не уходит, и волна это показывает.</figcaption></figure></div>
+</section>
+
+<section id="android">
+  <div class="split">
+    <div>
+      <h2>На телефоне</h2>
+      <p class="sub">Приложение для Android — сторона телефона: рассказывает компьютеру о звонках и делает то, что он просит.</p>
+      <ul><li>Сопряжение с компьютером по коду на экране телефона; только TLS, сертификат закреплён.</li><li>Для каждого компьютера вы выбираете: ничего, уведомление о звонках или сами звонки.</li><li>«Показывать, кто звонит» включаете вы: выключено — звонок просто «звонок».</li><li>Сопрягает Bluetooth с компьютером для голоса одной кнопкой.</li></ul>
+      <h3>Два варианта для Android</h3>
+      <table><tr><th></th><th>Store</th><th>Полный</th></tr><tr><td>Звонки: входящие, ответ, отклонить, набор, тоны, микрофон</td><td class="yes">✓</td><td class="yes">✓</td></tr><tr><td>Голос по Bluetooth</td><td class="yes">✓</td><td class="yes">✓</td></tr><tr><td>Имя звонящего и недавние вызовы с телефона</td><td class="no">не просит доступ к контактам и журналу (правила магазина)</td><td class="yes">✓</td></tr><tr><td>Голос по Wi-Fi через Shizuku</td><td class="no">—</td><td class="yes">✓ <span class="tag">экспериментально</span></td></tr></table>
+      <p class="note">Голосу по Wi-Fi нужен <a href="https://shizuku.rikka.app/">Shizuku</a> и телефон, модем которого отдаёт звук звонка (Android 13+). Это эксперимент, по умолчанию выключен; основной путь голоса — Bluetooth.</p>
+    </div>
+    <img class="phone-shot" src="../img/android-main.png" alt="На телефоне" loading="lazy">
+  </div>
+</section>
+
+<section id="how">
+  <h2>Как устроено</h2>
+  <p class="sub">Две стороны: телефон (сервер) и компьютер (<code>otsvetd</code>, клиент). Без облака и учётных записей: они говорят напрямую в вашей сети.</p>
+  <ol class="steps"><li>Телефон объявляет себя в локальной сети (mDNS <code>_otsvet._tcp</code>); <code>otsvetd</code> находит его или берёт адрес, введённый вручную.</li><li>Сопряжение один раз: телефон показывает шесть цифр, вы вводите их на компьютере. Стороны закрепляют сертификаты друг друга; дальше всё по TLS.</li><li>На телефоне вы выбираете, что получает этот компьютер. В режиме «звонки» <code>otsvetd</code> слышит каждый звонок, отвечает и набирает и хранит копию контактов и недавних вызовов для набора.</li><li>Голос идёт по Bluetooth: компьютер — гарнитура телефона, звук играет и пишется через PipeWire.</li><li>Окно звонка, расширение GNOME и <code>otsvetctl</code> говорят с <code>otsvetd</code> по D-Bus (<code>dev.otsvet.Otsvet1</code>).</li></ol>
+</section>
+
+<section id="privacy">
+  <h2>Приватность</h2>
+  <div class="grid"><div class="card"><p>Номера и имена передаются только по сопряжённому TLS-соединению и никогда не попадают в журналы, отчёты о сбоях и счётчики: звонок пишется по его id и состоянию, номер — числом цифр.</p></div><div class="card"><p>Копия контактов — ваша: <code>~/.local/share/otsvet/contacts/</code>, читать может только вы (права 0600), удаляется, когда телефон забыт.</p></div><div class="card"><p>Ничего не покидает вашу сеть. Свободное ПО под GPL-3.0-or-later.</p></div></div>
+</section>
+
+<section id="install">
+  <h2>Установка</h2>
+  <p class="sub">Пакетов пока нет: сборка из исходников. В релизах будут готовые программы и APK.</p>
+  <div class="split">
+    <div>
+      <h3>Linux</h3>
+      <p>Нужны Rust, GStreamer, GTK 4.14+, libadwaita 1.6+ (их -devel-пакеты), BlueZ и PipeWire 1.4+ с его гарнитурой (или oFono). Для расширения — GNOME Shell 46–51.</p>
+<pre><code>git clone https://github.com/Toxblh/otsvet-linux
+cd otsvet-linux
+./install.sh</code></pre>
+    </div>
+    <div>
+      <h3>Android</h3>
+      <p>Android 8.0 и новее. Откройте Отсвет, разрешите то, что он просит, включите «Доступен компьютерам».</p>
+<pre><code>git clone https://github.com/Toxblh/otsvet-android
+cd otsvet-android
+./gradlew assembleFullDebug</code></pre>
+    </div>
+  </div>
+  <p class="note">Потом: <code>otsvetctl phones</code>, <code>otsvetctl pair</code> и введите код с телефона. Для расширения GNOME один раз выйдите из сеанса и войдите снова.</p>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <span>Отсвет — GPL-3.0-or-later.</span>
+  <span><a href="https://github.com/Toxblh/otsvet-linux">otsvet-linux</a> · <a href="https://github.com/Toxblh/otsvet-android">otsvet-android</a> · <a href="https://github.com/Toxblh/otsvet-linux/blob/main/PROTOCOL.md">PROTOCOL.md</a></span>
+</div></footer>
+</body>
+</html>

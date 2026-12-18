@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Otsvet — your phone's calls on your Linux desktop</title>
+<meta name="description" content="Otsvet puts an Android phone on its person's Linux computer: calls first — ring, answer, dial, contacts, the voice over Bluetooth.">
+<meta property="og:title" content="Otsvet — your phone's calls on your Linux desktop">
+<meta property="og:description" content="Otsvet puts an Android phone on its person's Linux computer: calls first — ring, answer, dial, contacts, the voice over Bluetooth.">
+<meta property="og:image" content="https://toxblh.github.io/otsvet/img/en-call-dark.png">
+<link rel="alternate" hreflang="en" href="https://toxblh.github.io/otsvet/">
+<link rel="alternate" hreflang="ru" href="https://toxblh.github.io/otsvet/ru/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href=""><span class="logo"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M3.6 1.2c.4-.3 1-.3 1.3.1l1.8 2.3c.3.4.3.9 0 1.3l-.9 1.1a9.6 9.6 0 0 0 4.2 4.2l1.1-.9c.4-.3.9-.3 1.3 0l2.3 1.8c.4.3.4.9.1 1.3l-1 1.2c-.6.7-1.6 1-2.5.7A13.4 13.4 0 0 1 2 5.1c-.3-.9 0-1.9.7-2.5z"/></svg></span>Otsvet</a>
+  <nav class="links"><a href="#features">Features</a><a href="#screenshots">Screenshots</a><a href="#how">How it works</a><a href="#install">Install</a><a class="lang" href="ru/">Русский</a></nav>
+</div></header>
+
+<main class="wrap">
+<section class="hero">
+  <div>
+    <span class="pill-badge"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M3.6 1.2c.4-.3 1-.3 1.3.1l1.8 2.3c.3.4.3.9 0 1.3l-.9 1.1a9.6 9.6 0 0 0 4.2 4.2l1.1-.9c.4-.3.9-.3 1.3 0l2.3 1.8c.4.3.4.9.1 1.3l-1 1.2c-.6.7-1.6 1-2.5.7A13.4 13.4 0 0 1 2 5.1c-.3-.9 0-1.9.7-2.5z"/></svg>Call · 0:42</span>
+    <h1>Your phone's calls, <em>right on your Linux desktop</em></h1>
+    <p class="lead">Otsvet is a companion for your Android phone, in the spirit of KDE Connect. Its first job is calls: see who rings, answer, dial from your contacts and talk through the computer's speakers and microphone.</p>
+    <div class="buttons">
+      <a class="btn primary" href="https://github.com/Toxblh/otsvet-linux">Linux app</a>
+      <a class="btn" href="https://github.com/Toxblh/otsvet-android">Android app</a>
+      <a class="btn" href="#how">How it works</a>
+    </div>
+  </div>
+  <div class="stack">
+    <picture><source srcset="img/en-dialer-dark.png" media="(prefers-color-scheme: dark)"><img class="shot back" src="img/en-dialer-light.png" alt="Contacts and recent calls." loading="lazy"></picture>
+    <picture><source srcset="img/en-call-dark.png" media="(prefers-color-scheme: dark)"><img class="shot front" src="img/en-call-light.png" alt="A call: who, how long, both voices, mute, keypad, hang up." loading="lazy"></picture>
+  </div>
+</section>
+
+<section id="features">
+  <h2>What it does</h2>
+  <p class="sub">Everything below exists and works today. Otsvet is young (0.1): it is built in the open and tested on real phones.</p>
+  <div class="grid"><div class="card"><div class="ic">📞</div><h3>A call window of its own</h3><p>GTK 4 and libadwaita: who (avatar and name), how long, mute, a keypad for tones, hang up. Answer or decline when it rings.</p></div><div class="card"><div class="ic">🔢</div><h3>Dialer, contacts, recent calls</h3><p>Type a number on the keypad or search your contacts; recent calls are one click away. The name of a typed number is shown as you type.</p></div><div class="card"><div class="ic">🎧</div><h3>The voice over Bluetooth</h3><p>The computer becomes the phone's hands-free (HFP) through PipeWire's own telephony or oFono, as a car would. Otsvet pairs Bluetooth for you.</p></div><div class="card"><div class="ic">🌊</div><h3>Both voices, live</h3><p>A wave in the window: the other side on the left, you on the right; grey when you are muted.</p></div><div class="card"><div class="ic">🟢</div><h3>A call pill in the top bar</h3><p>GNOME: a green pill with a handset and the time, as on Android; the call pinned first in the notification list, with mute and hang up.</p></div><div class="card"><div class="ic">📌</div><h3>Always on top</h3><p>GNOME: the call window stays above every window and on every workspace.</p></div><div class="card"><div class="ic">🔗</div><h3>tel: links</h3><p>Click a phone number on a website and Otsvet opens with it typed in, Flatpak browsers included.</p></div><div class="card"><div class="ic">⌨️</div><h3>otsvetctl</h3><p>Everything from the terminal: phones, pairing, calls, dial, tones, mute, contacts, the voice check.</p></div></div>
+</section>
+
+<section id="screenshots">
+  <h2>Screenshots</h2>
+  <p class="sub">The call window follows the system: light or dark, English, Russian or Ukrainian.</p>
+  <div class="gallery"><figure><picture><source srcset="img/en-call-dark.png" media="(prefers-color-scheme: dark)"><img src="img/en-call-light.png" alt="A call: who, how long, both voices, mute, keypad, hang up." loading="lazy"></picture><figcaption>A call: who, how long, both voices, mute, keypad, hang up.</figcaption></figure><figure><picture><source srcset="img/en-ringing-dark.png" media="(prefers-color-scheme: dark)"><img src="img/en-ringing-light.png" alt="Ringing: answer or decline." loading="lazy"></picture><figcaption>Ringing: answer or decline.</figcaption></figure><figure><picture><source srcset="img/en-keypad-dark.png" media="(prefers-color-scheme: dark)"><img src="img/en-keypad-light.png" alt="The dialer: a number typed, its contact found." loading="lazy"></picture><figcaption>The dialer: a number typed, its contact found.</figcaption></figure><figure><picture><source srcset="img/en-dialer-dark.png" media="(prefers-color-scheme: dark)"><img src="img/en-dialer-light.png" alt="Contacts and recent calls." loading="lazy"></picture><figcaption>Contacts and recent calls.</figcaption></figure><figure><picture><source srcset="img/en-dialing-dark.png" media="(prefers-color-scheme: dark)"><img src="img/en-dialing-light.png" alt="Dialling, with the keypad open for menus." loading="lazy"></picture><figcaption>Dialling, with the keypad open for menus.</figcaption></figure><figure><picture><source srcset="img/en-muted-dark.png" media="(prefers-color-scheme: dark)"><img src="img/en-muted-light.png" alt="Muted: what you say does not leave, and the wave says so." loading="lazy"></picture><figcaption>Muted: what you say does not leave, and the wave says so.</figcaption></figure></div>
+</section>
+
+<section id="android">
+  <div class="split">
+    <div>
+      <h2>On the phone</h2>
+      <p class="sub">The Android app is the phone's side: it tells the computer about calls and does what it asks.</p>
+      <ul><li>Pairing with a computer by a code shown on the phone; TLS only, the certificate pinned.</li><li>For each computer you choose: nothing, a notification about calls, or the calls themselves.</li><li>“Show who is calling” is yours to switch: off, a call is only “a call”.</li><li>Pairs Bluetooth with the computer for the voice, from one button.</li></ul>
+      <h3>Two Android variants</h3>
+      <table><tr><th></th><th>Store</th><th>Full</th></tr><tr><td>Calls: ring, answer, decline, dial, tones, mute</td><td class="yes">✓</td><td class="yes">✓</td></tr><tr><td>The voice over Bluetooth</td><td class="yes">✓</td><td class="yes">✓</td></tr><tr><td>Caller's name and recent calls from the phone</td><td class="no">asks for no contacts or call log permission (store rules)</td><td class="yes">✓</td></tr><tr><td>Voice over Wi-Fi through Shizuku</td><td class="no">—</td><td class="yes">✓ <span class="tag">experimental</span></td></tr></table>
+      <p class="note">Voice over Wi-Fi needs <a href="https://shizuku.rikka.app/">Shizuku</a> and a phone whose modem lets the call's audio be taken (Android 13+). It is experimental and off by default; Bluetooth stays the way the voice goes.</p>
+    </div>
+    <img class="phone-shot" src="img/android-main.png" alt="On the phone" loading="lazy">
+  </div>
+</section>
+
+<section id="how">
+  <h2>How it works</h2>
+  <p class="sub">Two ends: the phone (a server) and the computer (<code>otsvetd</code>, a client). No cloud, no account: the two talk directly on your network.</p>
+  <ol class="steps"><li>The phone announces itself on the local network (mDNS <code>_otsvet._tcp</code>); <code>otsvetd</code> finds it, or takes its address typed by hand.</li><li>You pair once: the phone shows a six-digit code, you type it on the computer. Both pin each other's certificate; everything after is TLS.</li><li>On the phone you choose what this computer gets. In “calls”, <code>otsvetd</code> hears every call, answers and dials, and keeps a copy of your contacts and recent calls for the dialer.</li><li>The voice goes over Bluetooth: the computer is the phone's hands-free, the sound plays and records through PipeWire.</li><li>The call window, the GNOME extension and <code>otsvetctl</code> talk to <code>otsvetd</code> on D-Bus (<code>dev.otsvet.Otsvet1</code>).</li></ol>
+</section>
+
+<section id="privacy">
+  <h2>Privacy</h2>
+  <div class="grid"><div class="card"><p>Numbers and names travel only on a paired TLS connection, and never go into a log, a crash report or a counter: a call is logged by its id and state, a number by its count of digits.</p></div><div class="card"><p>The copy of your contacts is yours: <code>~/.local/share/otsvet/contacts/</code>, readable only by you (mode 0600), deleted when the phone is forgotten.</p></div><div class="card"><p>Nothing leaves your network. Free software under GPL-3.0-or-later.</p></div></div>
+</section>
+
+<section id="install">
+  <h2>Install</h2>
+  <p class="sub">There are no packages yet: build from source. Releases will carry ready binaries and APKs.</p>
+  <div class="split">
+    <div>
+      <h3>Linux</h3>
+      <p>Needs Rust, GStreamer, GTK 4.14+, libadwaita 1.6+ (their -devel packages), BlueZ and PipeWire 1.4+ with its hands-free (or oFono). GNOME Shell 46–51 for the extension.</p>
+<pre><code>git clone https://github.com/Toxblh/otsvet-linux
+cd otsvet-linux
+./install.sh</code></pre>
+    </div>
+    <div>
+      <h3>Android</h3>
+      <p>Android 8.0 or newer. Open Otsvet, allow what it asks, switch on “Available to computers”.</p>
+<pre><code>git clone https://github.com/Toxblh/otsvet-android
+cd otsvet-android
+./gradlew assembleFullDebug</code></pre>
+    </div>
+  </div>
+  <p class="note">Then: <code>otsvetctl phones</code>, <code>otsvetctl pair</code> and type the code the phone shows. Log out and in once for the GNOME extension.</p>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <span>Otsvet — GPL-3.0-or-later.</span>
+  <span><a href="https://github.com/Toxblh/otsvet-linux">otsvet-linux</a> · <a href="https://github.com/Toxblh/otsvet-android">otsvet-android</a> · <a href="https://github.com/Toxblh/otsvet-linux/blob/main/PROTOCOL.md">PROTOCOL.md</a></span>
+</div></footer>
+</body>
+</html>
