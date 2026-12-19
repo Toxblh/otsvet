@@ -156,8 +156,8 @@ T = {
 
 def pic(root, lang, name, alt, cls=""):
     c = f' class="{cls}"' if cls else ""
-    return (f'<picture><source srcset="{root}img/{lang}-{name}-dark.png" media="(prefers-color-scheme: dark)">'
-            f'<img{c} src="{root}img/{lang}-{name}-light.png" alt="{alt}" loading="lazy"></picture>')
+    return (f'<picture><source srcset="{root}img/{lang}-{name}-dark.png?v=2" media="(prefers-color-scheme: dark)">'
+            f'<img{c} src="{root}img/{lang}-{name}-light.png?v=2" alt="{alt}" loading="lazy"></picture>')
 
 
 def page(t):
