@@ -71,16 +71,20 @@
 
 <section id="privacy">
   <h2>Privacy</h2>
-  <div class="grid"><div class="card"><p>Numbers and names travel only on a paired TLS connection, and never go into a log, a crash report or a counter: a call is logged by its id and state, a number by its count of digits.</p></div><div class="card"><p>The copy of your contacts is yours: <code>~/.local/share/otsvet/contacts/</code>, readable only by you (mode 0600), deleted when the phone is forgotten.</p></div><div class="card"><p>Nothing leaves your network. Free software under GPL-3.0-or-later.</p></div></div>
+  <div class="grid"><div class="card"><p>Numbers and names travel only on a paired TLS connection, and never go into a log or an error report: a call is logged by its id and state, a number by its count of digits.</p></div><div class="card"><p>The copy of your contacts is yours: <code>~/.local/share/otsvet/contacts/</code>, readable only by you (mode 0600), deleted when the phone is forgotten.</p></div><div class="card"><p>Only anonymous error reports leave your network: what failed and where, the app and system versions, scrubbed of numbers, names and addresses. Switch them off on the phone’s main screen or with <code>otsvetctl reports off</code>. Free software under GPL-3.0-or-later.</p></div></div>
 </section>
 
 <section id="install">
   <h2>Install</h2>
-  <p class="sub">There are no packages yet: build from source. Releases will carry ready binaries and APKs.</p>
+  <p class="sub">Version 1.0.0: ready programs for Linux (x86_64) and APKs for Android. Or build from source.</p>
   <div class="split">
     <div>
       <h3>Linux</h3>
       <p>Needs Rust, GStreamer, GTK 4.14+, libadwaita 1.6+ (their -devel packages), BlueZ and PipeWire 1.4+ with its hands-free (or oFono). GNOME Shell 46–51 for the extension.</p>
+      <p class="cta"><a class="btn primary" href="https://github.com/Toxblh/otsvet-linux/releases/download/v1.0.0/otsvet-linux-v1.0.0-x86_64.tar.gz">Download for Linux</a> <a class="btn" href="https://github.com/Toxblh/otsvet-linux/releases">All releases</a></p>
+      <p>From source:</p>
+<pre><code>tar xf otsvet-linux-v1.0.0-x86_64.tar.gz
+cd otsvet-linux-v1.0.0-x86_64 && ./install.sh</code></pre>
 <pre><code>git clone https://github.com/Toxblh/otsvet-linux
 cd otsvet-linux
 ./install.sh</code></pre>
@@ -88,6 +92,8 @@ cd otsvet-linux
     <div>
       <h3>Android</h3>
       <p>Android 8.0 or newer. Open Otsvet, allow what it asks, switch on “Available to computers”.</p>
+      <p class="cta"><a class="btn primary" href="https://github.com/Toxblh/otsvet-android/releases/download/v1.0.0/otsvet-full-v1.0.0.apk">APK, full (with Shizuku)</a> <a class="btn" href="https://github.com/Toxblh/otsvet-android/releases/download/v1.0.0/otsvet-store-v1.0.0.apk">APK, store</a> <a class="btn" href="https://github.com/Toxblh/otsvet-android/releases">All releases</a></p>
+      <p>From source:</p>
 <pre><code>git clone https://github.com/Toxblh/otsvet-android
 cd otsvet-android
 ./gradlew assembleFullDebug</code></pre>

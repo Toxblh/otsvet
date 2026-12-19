@@ -71,16 +71,20 @@
 
 <section id="privacy">
   <h2>Приватность</h2>
-  <div class="grid"><div class="card"><p>Номера и имена передаются только по сопряжённому TLS-соединению и никогда не попадают в журналы, отчёты о сбоях и счётчики: звонок пишется по его id и состоянию, номер — числом цифр.</p></div><div class="card"><p>Копия контактов — ваша: <code>~/.local/share/otsvet/contacts/</code>, читать может только вы (права 0600), удаляется, когда телефон забыт.</p></div><div class="card"><p>Ничего не покидает вашу сеть. Свободное ПО под GPL-3.0-or-later.</p></div></div>
+  <div class="grid"><div class="card"><p>Номера и имена передаются только по сопряжённому TLS-соединению и никогда не попадают в журналы, отчёты о сбоях и счётчики: звонок пишется по его id и состоянию, номер — числом цифр.</p></div><div class="card"><p>Копия контактов — ваша: <code>~/.local/share/otsvet/contacts/</code>, читать может только вы (права 0600), удаляется, когда телефон забыт.</p></div><div class="card"><p>Из вашей сети уходят только анонимные отчёты об ошибках: что и где сломалось, версии приложения и системы — без номеров, имён и адресов. Выключаются на главном экране телефона или командой <code>otsvetctl reports off</code>. Свободное ПО под GPL-3.0-or-later.</p></div></div>
 </section>
 
 <section id="install">
   <h2>Установка</h2>
-  <p class="sub">Пакетов пока нет: сборка из исходников. В релизах будут готовые программы и APK.</p>
+  <p class="sub">Версия 1.0.0: готовые программы для Linux (x86_64) и APK для Android. Или сборка из исходников.</p>
   <div class="split">
     <div>
       <h3>Linux</h3>
       <p>Нужны Rust, GStreamer, GTK 4.14+, libadwaita 1.6+ (их -devel-пакеты), BlueZ и PipeWire 1.4+ с его гарнитурой (или oFono). Для расширения — GNOME Shell 46–51.</p>
+      <p class="cta"><a class="btn primary" href="https://github.com/Toxblh/otsvet-linux/releases/download/v1.0.0/otsvet-linux-v1.0.0-x86_64.tar.gz">Скачать для Linux</a> <a class="btn" href="https://github.com/Toxblh/otsvet-linux/releases">Все релизы</a></p>
+      <p>Из исходников:</p>
+<pre><code>tar xf otsvet-linux-v1.0.0-x86_64.tar.gz
+cd otsvet-linux-v1.0.0-x86_64 && ./install.sh</code></pre>
 <pre><code>git clone https://github.com/Toxblh/otsvet-linux
 cd otsvet-linux
 ./install.sh</code></pre>
@@ -88,6 +92,8 @@ cd otsvet-linux
     <div>
       <h3>Android</h3>
       <p>Android 8.0 и новее. Откройте Отсвет, разрешите то, что он просит, включите «Доступен компьютерам».</p>
+      <p class="cta"><a class="btn primary" href="https://github.com/Toxblh/otsvet-android/releases/download/v1.0.0/otsvet-full-v1.0.0.apk">APK, полный (с Shizuku)</a> <a class="btn" href="https://github.com/Toxblh/otsvet-android/releases/download/v1.0.0/otsvet-store-v1.0.0.apk">APK, для магазинов</a> <a class="btn" href="https://github.com/Toxblh/otsvet-android/releases">Все релизы</a></p>
+      <p>Из исходников:</p>
 <pre><code>git clone https://github.com/Toxblh/otsvet-android
 cd otsvet-android
 ./gradlew assembleFullDebug</code></pre>

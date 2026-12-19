@@ -5,6 +5,12 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 GH = "https://github.com/Toxblh"
+VERSION = "v1.0.0"
+DL = {
+    "linux": f"{GH}/otsvet-linux/releases/download/{VERSION}/otsvet-linux-{VERSION}-x86_64.tar.gz",
+    "full": f"{GH}/otsvet-android/releases/download/{VERSION}/otsvet-full-{VERSION}.apk",
+    "store": f"{GH}/otsvet-android/releases/download/{VERSION}/otsvet-store-{VERSION}.apk",
+}
 
 PHONE_ICON = '<svg viewBox="0 0 16 16" fill="currentColor"><path d="M3.6 1.2c.4-.3 1-.3 1.3.1l1.8 2.3c.3.4.3.9 0 1.3l-.9 1.1a9.6 9.6 0 0 0 4.2 4.2l1.1-.9c.4-.3.9-.3 1.3 0l2.3 1.8c.4.3.4.9.1 1.3l-1 1.2c-.6.7-1.6 1-2.5.7A13.4 13.4 0 0 1 2 5.1c-.3-.9 0-1.9.7-2.5z"/></svg>'
 
@@ -65,11 +71,12 @@ T = {
         ],
         "p_h": "Privacy",
         "p": [
-            "Numbers and names travel only on a paired TLS connection, and never go into a log, a crash report or a counter: a call is logged by its id and state, a number by its count of digits.",
+            "Numbers and names travel only on a paired TLS connection, and never go into a log or an error report: a call is logged by its id and state, a number by its count of digits.",
             "The copy of your contacts is yours: <code>~/.local/share/otsvet/contacts/</code>, readable only by you (mode 0600), deleted when the phone is forgotten.",
-            "Nothing leaves your network. Free software under GPL-3.0-or-later.",
+            "Only anonymous error reports leave your network: what failed and where, the app and system versions, scrubbed of numbers, names and addresses. Switch them off on the phone’s main screen or with <code>otsvetctl reports off</code>. Free software under GPL-3.0-or-later.",
         ],
-        "i_h": "Install", "i_sub": "There are no packages yet: build from source. Releases will carry ready binaries and APKs.",
+        "i_h": "Install", "i_sub": "Version 1.0.0: ready programs for Linux (x86_64) and APKs for Android. Or build from source.",
+        "dl_linux": "Download for Linux", "dl_full": "APK, full (with Shizuku)", "dl_store": "APK, store", "dl_all": "All releases", "dl_src": "From source:",
         "i_linux": "Linux", "i_android": "Android",
         "i_linux_req": "Needs Rust, GStreamer, GTK 4.14+, libadwaita 1.6+ (their -devel packages), BlueZ and PipeWire 1.4+ with its hands-free (or oFono). GNOME Shell 46–51 for the extension.",
         "i_android_req": "Android 8.0 or newer. Open Otsvet, allow what it asks, switch on “Available to computers”.",
@@ -134,9 +141,10 @@ T = {
         "p": [
             "Номера и имена передаются только по сопряжённому TLS-соединению и никогда не попадают в журналы, отчёты о сбоях и счётчики: звонок пишется по его id и состоянию, номер — числом цифр.",
             "Копия контактов — ваша: <code>~/.local/share/otsvet/contacts/</code>, читать может только вы (права 0600), удаляется, когда телефон забыт.",
-            "Ничего не покидает вашу сеть. Свободное ПО под GPL-3.0-or-later.",
+            "Из вашей сети уходят только анонимные отчёты об ошибках: что и где сломалось, версии приложения и системы — без номеров, имён и адресов. Выключаются на главном экране телефона или командой <code>otsvetctl reports off</code>. Свободное ПО под GPL-3.0-or-later.",
         ],
-        "i_h": "Установка", "i_sub": "Пакетов пока нет: сборка из исходников. В релизах будут готовые программы и APK.",
+        "i_h": "Установка", "i_sub": "Версия 1.0.0: готовые программы для Linux (x86_64) и APK для Android. Или сборка из исходников.",
+        "dl_linux": "Скачать для Linux", "dl_full": "APK, полный (с Shizuku)", "dl_store": "APK, для магазинов", "dl_all": "Все релизы", "dl_src": "Из исходников:",
         "i_linux": "Linux", "i_android": "Android",
         "i_linux_req": "Нужны Rust, GStreamer, GTK 4.14+, libadwaita 1.6+ (их -devel-пакеты), BlueZ и PipeWire 1.4+ с его гарнитурой (или oFono). Для расширения — GNOME Shell 46–51.",
         "i_android_req": "Android 8.0 и новее. Откройте Отсвет, разрешите то, что он просит, включите «Доступен компьютерам».",
@@ -255,6 +263,10 @@ def page(t):
     <div>
       <h3>{t["i_linux"]}</h3>
       <p>{t["i_linux_req"]}</p>
+      <p class="cta"><a class="btn primary" href="{DL["linux"]}">{t["dl_linux"]}</a> <a class="btn" href="{GH}/otsvet-linux/releases">{t["dl_all"]}</a></p>
+      <p>{t["dl_src"]}</p>
+<pre><code>tar xf otsvet-linux-{VERSION}-x86_64.tar.gz
+cd otsvet-linux-{VERSION}-x86_64 && ./install.sh</code></pre>
 <pre><code>git clone {GH}/otsvet-linux
 cd otsvet-linux
 ./install.sh</code></pre>
@@ -262,6 +274,8 @@ cd otsvet-linux
     <div>
       <h3>{t["i_android"]}</h3>
       <p>{t["i_android_req"]}</p>
+      <p class="cta"><a class="btn primary" href="{DL["full"]}">{t["dl_full"]}</a> <a class="btn" href="{DL["store"]}">{t["dl_store"]}</a> <a class="btn" href="{GH}/otsvet-android/releases">{t["dl_all"]}</a></p>
+      <p>{t["dl_src"]}</p>
 <pre><code>git clone {GH}/otsvet-android
 cd otsvet-android
 ./gradlew assembleFullDebug</code></pre>
