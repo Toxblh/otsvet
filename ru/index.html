@@ -76,15 +76,15 @@
 
 <section id="install">
   <h2>Установка</h2>
-  <p class="sub">Версия 1.0.0: готовые программы для Linux (x86_64) и APK для Android. Или сборка из исходников.</p>
+  <p class="sub">Версия 1.2.0: готовые программы для Linux (x86_64) и APK для Android. Или сборка из исходников.</p>
   <div class="split">
     <div>
       <h3>Linux</h3>
       <p>Нужны Rust, GStreamer, GTK 4.14+, libadwaita 1.6+ (их -devel-пакеты), BlueZ и PipeWire 1.4+ с его гарнитурой (или oFono). Для расширения — GNOME Shell 46–51.</p>
-      <p class="cta"><a class="btn primary" href="https://github.com/Toxblh/otsvet-linux/releases/download/v1.0.0/otsvet-linux-v1.0.0-x86_64.tar.gz">Скачать для Linux</a> <a class="btn" href="https://github.com/Toxblh/otsvet-linux/releases">Все релизы</a></p>
+      <p class="cta"><a class="btn primary" href="https://github.com/Toxblh/otsvet-linux/releases/download/v1.2.0/otsvet-linux-v1.2.0-x86_64.tar.gz">Скачать для Linux</a> <a class="btn" href="https://github.com/Toxblh/otsvet-linux/releases">Все релизы</a></p>
       <p>Из исходников:</p>
-<pre><code>tar xf otsvet-linux-v1.0.0-x86_64.tar.gz
-cd otsvet-linux-v1.0.0-x86_64 && ./install.sh</code></pre>
+<pre><code>tar xf otsvet-linux-v1.2.0-x86_64.tar.gz
+cd otsvet-linux-v1.2.0-x86_64 && ./install.sh</code></pre>
 <pre><code>git clone https://github.com/Toxblh/otsvet-linux
 cd otsvet-linux
 ./install.sh</code></pre>
@@ -92,14 +92,14 @@ cd otsvet-linux
     <div>
       <h3>Android</h3>
       <p>Android 8.0 и новее. Откройте Отсвет, разрешите то, что он просит, включите «Доступен компьютерам».</p>
-      <p class="cta"><a class="btn primary" href="https://github.com/Toxblh/otsvet-android/releases/download/v1.0.0/otsvet-full-v1.0.0.apk">APK, полный (с Shizuku)</a> <a class="btn" href="https://github.com/Toxblh/otsvet-android/releases/download/v1.0.0/otsvet-store-v1.0.0.apk">APK, для магазинов</a> <a class="btn" href="https://github.com/Toxblh/otsvet-android/releases">Все релизы</a></p>
+      <p class="cta"><a class="btn primary" href="https://github.com/Toxblh/otsvet-android/releases/download/v1.2.0/otsvet-full-v1.2.0.apk">APK, полный (с Shizuku)</a> <a class="btn" href="https://github.com/Toxblh/otsvet-android/releases/download/v1.2.0/otsvet-store-v1.2.0.apk">APK, для магазинов</a> <a class="btn" href="https://github.com/Toxblh/otsvet-android/releases">Все релизы</a></p>
       <p>Из исходников:</p>
 <pre><code>git clone https://github.com/Toxblh/otsvet-android
 cd otsvet-android
 ./gradlew assembleFullDebug</code></pre>
     </div>
   </div>
-  <p class="note">Потом: <code>otsvetctl phones</code>, <code>otsvetctl pair</code> и введите код с телефона. Для расширения GNOME один раз выйдите из сеанса и войдите снова.</p>
+  <p class="note">Потом откройте Отсвет на компьютере: окно настройки свяжет его с телефоном по коду, сопряжёт Bluetooth и проверит голос. Для расширения GNOME один раз выйдите из сеанса и войдите снова.</p>
 </section>
 </main>
 

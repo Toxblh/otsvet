@@ -5,7 +5,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 GH = "https://github.com/Toxblh"
-VERSION = "v1.0.0"
+VERSION = "v1.2.0"
 DL = {
     "linux": f"{GH}/otsvet-linux/releases/download/{VERSION}/otsvet-linux-{VERSION}-x86_64.tar.gz",
     "full": f"{GH}/otsvet-android/releases/download/{VERSION}/otsvet-full-{VERSION}.apk",
@@ -75,12 +75,12 @@ T = {
             "The copy of your contacts is yours: <code>~/.local/share/otsvet/contacts/</code>, readable only by you (mode 0600), deleted when the phone is forgotten.",
             "Only anonymous error reports leave your network: what failed and where, the app and system versions, scrubbed of numbers, names and addresses. Switch them off on the phone’s main screen or with <code>otsvetctl reports off</code>. Free software under GPL-3.0-or-later.",
         ],
-        "i_h": "Install", "i_sub": "Version 1.0.0: ready programs for Linux (x86_64) and APKs for Android. Or build from source.",
+        "i_h": "Install", "i_sub": "Version 1.2.0: ready programs for Linux (x86_64) and APKs for Android. Or build from source.",
         "dl_linux": "Download for Linux", "dl_full": "APK, full (with Shizuku)", "dl_store": "APK, store", "dl_all": "All releases", "dl_src": "From source:",
         "i_linux": "Linux", "i_android": "Android",
         "i_linux_req": "Needs Rust, GStreamer, GTK 4.14+, libadwaita 1.6+ (their -devel packages), BlueZ and PipeWire 1.4+ with its hands-free (or oFono). GNOME Shell 46–51 for the extension.",
         "i_android_req": "Android 8.0 or newer. Open Otsvet, allow what it asks, switch on “Available to computers”.",
-        "i_after": "Then: <code>otsvetctl phones</code>, <code>otsvetctl pair</code> and type the code the phone shows. Log out and in once for the GNOME extension.",
+        "i_after": "Then open Otsvet on the computer: its setup window pairs the phone by the code it shows, sets up Bluetooth and checks the voice. Log out and in once for the GNOME extension.",
         "foot": "Otsvet — GPL-3.0-or-later.",
     },
     "ru": {
@@ -143,12 +143,12 @@ T = {
             "Копия контактов — ваша: <code>~/.local/share/otsvet/contacts/</code>, читать может только вы (права 0600), удаляется, когда телефон забыт.",
             "Из вашей сети уходят только анонимные отчёты об ошибках: что и где сломалось, версии приложения и системы — без номеров, имён и адресов. Выключаются на главном экране телефона или командой <code>otsvetctl reports off</code>. Свободное ПО под GPL-3.0-or-later.",
         ],
-        "i_h": "Установка", "i_sub": "Версия 1.0.0: готовые программы для Linux (x86_64) и APK для Android. Или сборка из исходников.",
+        "i_h": "Установка", "i_sub": "Версия 1.2.0: готовые программы для Linux (x86_64) и APK для Android. Или сборка из исходников.",
         "dl_linux": "Скачать для Linux", "dl_full": "APK, полный (с Shizuku)", "dl_store": "APK, для магазинов", "dl_all": "Все релизы", "dl_src": "Из исходников:",
         "i_linux": "Linux", "i_android": "Android",
         "i_linux_req": "Нужны Rust, GStreamer, GTK 4.14+, libadwaita 1.6+ (их -devel-пакеты), BlueZ и PipeWire 1.4+ с его гарнитурой (или oFono). Для расширения — GNOME Shell 46–51.",
         "i_android_req": "Android 8.0 и новее. Откройте Отсвет, разрешите то, что он просит, включите «Доступен компьютерам».",
-        "i_after": "Потом: <code>otsvetctl phones</code>, <code>otsvetctl pair</code> и введите код с телефона. Для расширения GNOME один раз выйдите из сеанса и войдите снова.",
+        "i_after": "Потом откройте Отсвет на компьютере: окно настройки свяжет его с телефоном по коду, сопряжёт Bluetooth и проверит голос. Для расширения GNOME один раз выйдите из сеанса и войдите снова.",
         "foot": "Отсвет — GPL-3.0-or-later.",
     },
 }

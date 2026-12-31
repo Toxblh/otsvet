@@ -76,15 +76,15 @@
 
 <section id="install">
   <h2>Install</h2>
-  <p class="sub">Version 1.0.0: ready programs for Linux (x86_64) and APKs for Android. Or build from source.</p>
+  <p class="sub">Version 1.2.0: ready programs for Linux (x86_64) and APKs for Android. Or build from source.</p>
   <div class="split">
     <div>
       <h3>Linux</h3>
       <p>Needs Rust, GStreamer, GTK 4.14+, libadwaita 1.6+ (their -devel packages), BlueZ and PipeWire 1.4+ with its hands-free (or oFono). GNOME Shell 46–51 for the extension.</p>
-      <p class="cta"><a class="btn primary" href="https://github.com/Toxblh/otsvet-linux/releases/download/v1.0.0/otsvet-linux-v1.0.0-x86_64.tar.gz">Download for Linux</a> <a class="btn" href="https://github.com/Toxblh/otsvet-linux/releases">All releases</a></p>
+      <p class="cta"><a class="btn primary" href="https://github.com/Toxblh/otsvet-linux/releases/download/v1.2.0/otsvet-linux-v1.2.0-x86_64.tar.gz">Download for Linux</a> <a class="btn" href="https://github.com/Toxblh/otsvet-linux/releases">All releases</a></p>
       <p>From source:</p>
-<pre><code>tar xf otsvet-linux-v1.0.0-x86_64.tar.gz
-cd otsvet-linux-v1.0.0-x86_64 && ./install.sh</code></pre>
+<pre><code>tar xf otsvet-linux-v1.2.0-x86_64.tar.gz
+cd otsvet-linux-v1.2.0-x86_64 && ./install.sh</code></pre>
 <pre><code>git clone https://github.com/Toxblh/otsvet-linux
 cd otsvet-linux
 ./install.sh</code></pre>
@@ -92,14 +92,14 @@ cd otsvet-linux
     <div>
       <h3>Android</h3>
       <p>Android 8.0 or newer. Open Otsvet, allow what it asks, switch on “Available to computers”.</p>
-      <p class="cta"><a class="btn primary" href="https://github.com/Toxblh/otsvet-android/releases/download/v1.0.0/otsvet-full-v1.0.0.apk">APK, full (with Shizuku)</a> <a class="btn" href="https://github.com/Toxblh/otsvet-android/releases/download/v1.0.0/otsvet-store-v1.0.0.apk">APK, store</a> <a class="btn" href="https://github.com/Toxblh/otsvet-android/releases">All releases</a></p>
+      <p class="cta"><a class="btn primary" href="https://github.com/Toxblh/otsvet-android/releases/download/v1.2.0/otsvet-full-v1.2.0.apk">APK, full (with Shizuku)</a> <a class="btn" href="https://github.com/Toxblh/otsvet-android/releases/download/v1.2.0/otsvet-store-v1.2.0.apk">APK, store</a> <a class="btn" href="https://github.com/Toxblh/otsvet-android/releases">All releases</a></p>
       <p>From source:</p>
 <pre><code>git clone https://github.com/Toxblh/otsvet-android
 cd otsvet-android
 ./gradlew assembleFullDebug</code></pre>
     </div>
   </div>
-  <p class="note">Then: <code>otsvetctl phones</code>, <code>otsvetctl pair</code> and type the code the phone shows. Log out and in once for the GNOME extension.</p>
+  <p class="note">Then open Otsvet on the computer: its setup window pairs the phone by the code it shows, sets up Bluetooth and checks the voice. Log out and in once for the GNOME extension.</p>
 </section>
 </main>
 
